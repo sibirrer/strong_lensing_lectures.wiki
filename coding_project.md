@@ -16,7 +16,7 @@ Upon completion of this project, you become a contributor to lenstronomy and wil
 
 You will be contributing to the [lenstronomy](https://github.com/lenstronomy/lenstronomy) software.
 - Follow the [contribution guidelines](https://github.com/lenstronomy/lenstronomy/blob/main/CONTRIBUTING.rst) and make a new branch on your Github repository.
-If you are less familiar with GitHub, please read through the [Basic Github usage wiki page](https://github.com/sibirrer/strong_lensing_lectures/wiki/Computing/Basic-Github-usage.md).
+If you are less familiar with GitHub, please read through the [Basic Github usage wiki page](https://github.com/sibirrer/strong_lensing_lectures/wiki/../Basic-Github-usage.md).
 
 I recommend you using an IDE (integrated development environment) or a dedicated code editor. Among the popular (with free student versions) are
 - [VS Code](https://code.visualstudio.com)
