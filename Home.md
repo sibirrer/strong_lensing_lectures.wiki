@@ -1,6 +1,6 @@
 ## General Information
 
-Class time and place:  MonWed 3:30 - 4:50pm, ESS 450
+Class time and place:  MonWed 2:00 - 3:20pm, Humanities 3015
 
 
 Instructor: Simon Birrer (simon.birrer 'at' stony brook.edu, ESS 457-A)  
