@@ -1,6 +1,6 @@
 | Date | Topics          | Slides                | Tutorials                          | Homework                        |
 |--| ------- |-------------|---------------------------------|-------------------------------------------|
-| Jan 27 | Intro, Historical perspective on gravitational lensing ||||
+| Jan 27 | [Intro, Historical perspective on gravitational lensing](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture1) ||||
 | Jan 29 | Bending of light 1 ||||
 | Feb 03 | Bending of light 2 ||||
 | Feb 05 | Gravitational lensing formalism 1 - the lens equations ||||
