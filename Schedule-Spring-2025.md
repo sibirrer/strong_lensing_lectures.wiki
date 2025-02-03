@@ -2,10 +2,10 @@
 |--| ------- |-------------|---------------------------------|-------------------------------------------|
 | Jan 27 | [Intro, Historical perspective on gravitational lensing](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture1) ||||
 | Jan 29 | Bending of light 1 ||||
-| Feb 03 | Bending of light 2 ||||
-| Feb 05 | Gravitational lensing formalism 1 - the lens equations ||||
-| Feb 10 | Gravitational lensing formalism 2 - observables and degeneracies ||||
-| Feb 12 | Mass distributions and deflection angles ||||
+| Feb 03 | [Gravitational lensing formalism 1 - the lens equations](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture3) ||| Homework due Feb 5 |
+| Feb 05 | [Gravitational lensing formalism 2 - lensing differentiables](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture4) || Class prep reading | Homework due Feb 10|
+| Feb 10 | [Gravitational lensing formalism 3 - observables and degeneracies](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture5) ||||
+| Feb 12 | Mass distributions ||||
 | Feb 17 | Lens modeling and posterior inference ||||
 | Feb 19 | Bayesian statistics ||||
 | Feb 24 | Python and software development ||||
