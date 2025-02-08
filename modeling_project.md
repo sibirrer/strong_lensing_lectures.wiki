@@ -14,7 +14,8 @@ The final product of this project is a Jupyer notebook presenting the modeling o
 ### Modeling a mock lens
 
 1. Check out the notebook ["*Fitting a lens model by hand.ipynb*"](https://github.com/ajshajib/lens_modeling_tutorial/blob/main/notebooks/Fitting%20a%20lens%20model%20by%20hand.ipynb) and try to develop an 
-   intuition for how different parameters involved in a lensing system can change the look of the system. Create a perfectly round Einstein ring by appropriately choosing the slider values in the section “Simulating a lens system.” In the section “Demonstration of lens modeling by tuning parameters by hand”, try to achieve a reduced $\chi^2$ as close to 1 as possible. If you want to look at the right answers, they’re given here.
+   intuition for how different parameters involved in a lensing system can change the look of the system. Create a perfectly round Einstein ring by appropriately choosing the slider values in the section “Simulating a lens system.” 
+   In the section “Demonstration of lens modeling by tuning parameters by hand”, try to achieve a reduced $\chi^2$ as close to 1 as possible. If you want to look at the right answers, they’re given here.
 2. Work with the notebook ["*Intro to lens modeling with lenstornomy.ipynb*"](https://github.com/ajshajib/lens_modeling_tutorial/blob/main/notebooks/Intro%20to%20lens%20modeling%20with%20lenstronomy.ipynb). Fit the 
    lensing system given to you. The fitting is done well when you get a reduced $\chi^2$ very close 
    to 1.
