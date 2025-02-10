@@ -34,3 +34,6 @@ The success story of lensing as an astrophysical tool is closely tied to technol
 This class will cover the lensing formalism, and discuss lensing applications and techniques.  It will include a brief introduction of Bayesian statistics and Monte Carlo Markov Chains (MCMC), and several opportunities to work with actual data to reproduce research at the frontier of current gravitational lensing science.
 
 The content will be a mix of lectures, homework assignments, and projects at the forefront of science, including the use of recent science observations, and paper discussions.
+
+# Lecture notes
+Lecture notes can be accessed through the [google drive](https://drive.google.com/drive/folders/1nCrvZqDybrPVq-J-o6NROFelXG1Fv4vV?usp=sharing) (for Stony Brook students only).
