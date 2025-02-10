@@ -4,7 +4,7 @@
 | Jan 29 | Bending of light 1 ||||
 | Feb 03 | [Gravitational lensing formalism 1 - the lens equations](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture3) ||| Homework due Feb 5 |
 | Feb 05 | [Gravitational lensing formalism 2 - lensing differentiables](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture4) || Class prep reading | Homework due Feb 10|
-| Feb 10 | [Gravitational lensing formalism 3 - observables and degeneracies](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture5) ||Class prep reading||
+| Feb 10 | [Gravitational lensing formalism 3 - observables and degeneracies](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture5) ||Class prep reading| Homework due Feb 13|
 | Feb 12 | [Mass distributions and lens modeling](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture6) ||| [Modeling project](https://github.com/sibirrer/strong_lensing_lectures/wiki/modeling_project) due Feb 26|
 | Feb 17 | Bayesian statistics and posterior inference ||||
 | Feb 19 | Python and software development |||[Coding project](https://github.com/sibirrer/strong_lensing_lectures/wiki/coding_project) due March 12|
