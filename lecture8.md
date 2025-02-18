@@ -9,3 +9,12 @@ Homework and project:
 - Official start of the [Coding project](https://github.com/sibirrer/strong_lensing_lectures/wiki/coding_project) due March 12.
 - Specify by Feb 26 what lens model to update/improve and talk with the Professor.
 - First pull request due March 06.
+
+
+Useful links:
+
+- [Unit testing](https://realpython.com/python-testing/)
+- [Line profile](https://jakevdp.github.io/PythonDataScienceHandbook/01.07-timing-and-profiling.html)
+- [Python packaging with cookiecutter](https://cookiecutter.readthedocs.io/en/stable/usage.html)
+See detailed documentation about the files [on cookiecutter Github](https://github.com/claws/cookiecutter-python-project/blob/master/README.rst)
+

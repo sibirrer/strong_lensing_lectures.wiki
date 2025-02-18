@@ -8,7 +8,7 @@
 | Feb 12 | [Mass distributions and lens modeling](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture6) ||| [Modeling project](https://github.com/sibirrer/strong_lensing_lectures/wiki/modeling_project) due Feb 26|
 | Feb 17 | [Bayesian statistics and posterior inference](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture7) ||||
 | Feb 19 | [Python and software development](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture8) |||[Coding project](https://github.com/sibirrer/strong_lensing_lectures/wiki/coding_project) due March 12|
-| Feb 24 | Time-delay cosmography and the TDCOSMO project ||||
+| Feb 24 | [Time-delay cosmography and the measurement of the Hubble constant](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture9) ||||
 | Feb 26 | Modeling project discussion ||| [Modeling project](https://github.com/sibirrer/strong_lensing_lectures/wiki/modeling_project) due|
 | Mar 03 | Double source plane lenses ||||
 | Mar 06 | Caustics and critical curves - the strong lensing cross-section  |||[Coding project](https://github.com/sibirrer/strong_lensing_lectures/wiki/coding_project) first pull request due|
