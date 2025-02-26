@@ -10,7 +10,7 @@
 | Feb 19 | [Python and software development](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture8) |||[Coding project](https://github.com/sibirrer/strong_lensing_lectures/wiki/coding_project) due March 12|
 | Feb 24 | [Time-delay cosmography and the measurement of the Hubble constant](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture9) ||||
 | Feb 26 | Modeling project discussion ||| [Modeling project](https://github.com/sibirrer/strong_lensing_lectures/wiki/modeling_project) due|
-| Mar 03 | Double source plane lenses ||||
+| Mar 03 | [Double source plane lenses](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture11) ||||
 | Mar 06 | Caustics and critical curves - the strong lensing cross-section  |||[Coding project](https://github.com/sibirrer/strong_lensing_lectures/wiki/coding_project) first pull request due|
 | Mar 10 | The abundance of strong lenses and how to find them ||||
 | Mar 12 | Multi-plane lensing and exotic lenses - Einstein zig-zac and caustic catastrophes ||||
