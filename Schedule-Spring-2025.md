@@ -13,7 +13,7 @@
 | Mar 03 | [Double source plane lenses & critical curves and caustics - the strong lensing cross-section](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture11) ||||
 | Mar 05 | [Simulating populations of strong lenses](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture12)  ||||
 | Mar 10 | [The abundance of strong lenses and how to find them](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture13) |||[Coding project](https://github.com/sibirrer/strong_lensing_lectures/wiki/coding_project) first pull request due|
-| Mar 12 | Multi-plane lensing and exotic lenses - Einstein zig-zac and caustic catastrophes |||[Coding project](https://github.com/sibirrer/strong_lensing_lectures/wiki/coding_project) due|
+| Mar 12 | [Multi-plane lensing and exotic lenses - Einstein zig-zac and caustic catastrophes](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture14) |||[Coding project](https://github.com/sibirrer/strong_lensing_lectures/wiki/coding_project) due|
 | Mar 17 | _Spring Break_ - no classes ||||
 | Mar 19 | _Spring Break_ - no classes ||||
 | Mar 24 | Micro-lensing I ||||
