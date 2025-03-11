@@ -14,7 +14,7 @@
 | Mar 05 | [Simulating populations of strong lenses](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture12)  ||||
 | Mar 10 | [The abundance of strong lenses and how to find them](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture13) |||[Coding project](https://github.com/sibirrer/strong_lensing_lectures/wiki/coding_project) first pull request due|
 | Mar 12 | [Multi-plane lensing and exotic lenses - Einstein zig-zac and caustic catastrophes](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture14) |||[Coding project](https://github.com/sibirrer/strong_lensing_lectures/wiki/coding_project) due|
-| Mar 17 | _Spring Break_ - no classes ||||
+| Mar 17 | _Spring Break_ - no classes |||[final project](https://github.com/sibirrer/strong_lensing_lectures/wiki/final_projects) idea proposal/idea sent to Prof with literature suggestion|
 | Mar 19 | _Spring Break_ - no classes ||||
 | Mar 24 | Micro-lensing I ||||
 | Mar 26 | Micro-lensing II ||||
@@ -29,4 +29,4 @@
 | Apr 28 | Lensed gravitational waves ||||
 | Apr 30 | Final project work & special topic TBD ||||
 | May 05 | Final project work & special topic TBD ||||
-| May 07 | Final presentations ||||
+| May 07 | Final presentations |||[final project](https://github.com/sibirrer/strong_lensing_lectures/wiki/final_projects)  submission|

@@ -62,3 +62,9 @@ A report in the form of a publication with the [AAS template](https://journals.a
 You can also find the template from [overleaf](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.overleaf.com/latex/templates/aastex-template-for-submissions-to-aas-journals-apj-aj-apjs-apjl-psj-rnaas/vwyggrqvhcgz&ved=2ahUKEwj7q-rz5oKMAxWJKlkFHXTSCa0QFnoECB4QAQ&usg=AOvVaw3tEClMzAvme1zYNVCA_nKJ).
 The report in the form of a paper should contain an introduction with a motivation, a main body of text describing the analysis, and a discussion and conclusion.
 The report should be complemented by any analysis notebook that is required to reproduce the work.
+
+
+## Timeline
+- March 17th: Outline of project with literature search and suggestions sent to Prof.
+- by-weekly check-ins on progress on Wednesday lectures
+- final submission May 07
