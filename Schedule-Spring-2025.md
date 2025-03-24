@@ -14,10 +14,10 @@
 | Mar 05 | [Simulating populations of strong lenses](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture12)  ||||
 | Mar 10 | [The abundance of strong lenses and how to find them](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture13) |||[Coding project](https://github.com/sibirrer/strong_lensing_lectures/wiki/coding_project) first pull request due|
 | Mar 12 | [Multi-plane lensing and exotic lenses - Einstein zig-zac and caustic catastrophes](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture14) |||[Coding project](https://github.com/sibirrer/strong_lensing_lectures/wiki/coding_project) due|
-| Mar 17 | _Spring Break_ - no classes |||[final project](https://github.com/sibirrer/strong_lensing_lectures/wiki/final_projects) idea proposal/idea sent to Prof with literature suggestion|
+| Mar 17 | _Spring Break_ - no classes ||||
 | Mar 19 | _Spring Break_ - no classes ||||
-| Mar 24 | Micro-lensing I ||||
-| Mar 26 | Micro-lensing II ||||
+| Mar 24 | [Micro-lensing I](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture15) |||[final project](https://github.com/sibirrer/strong_lensing_lectures/wiki/final_projects) idea proposal/idea sent to Prof with literature suggestion|
+| Mar 26 | [Micro-lensing II](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture16) ||||
 | Mar 31 | Quasar microlensing ||||
 | Apr 02 | Lensed supernovae - SN Refsdal and more ||||
 | Apr 07 | Dark substructure I - gravitational imaging ||||
