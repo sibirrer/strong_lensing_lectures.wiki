@@ -19,7 +19,7 @@
 | Mar 24 | [Micro-lensing I](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture15) |||[final project](https://github.com/sibirrer/strong_lensing_lectures/wiki/final_projects) idea proposal/idea sent to Prof with literature suggestion|
 | Mar 26 | [Micro-lensing II](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture16) ||||
 | Mar 31 | [Quasar microlensing](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture17) ||||
-| Apr 02 | Galaxy cluster lensing|||
+| Apr 02 | Final project work|||
 | Apr 07 | Dark substructure I - gravitational imaging ||||
 | Apr 09 | Dark substructure II - flux ratio statistics ||||
 | Apr 14 | Lensed supernovae - SN Refsdal and more  ||||
@@ -27,6 +27,6 @@
 | Apr 21 | CMB lensing ||||
 | Apr 23 | Lensing of a single star ||||
 | Apr 28 | Lensed gravitational waves ||||
-| Apr 30 | Final project work & special topic TBD ||||
+| Apr 30 | Final project work & Galaxy cluster lensing ||||
 | May 05 | Final project work & special topic TBD ||||
 | May 07 | Final presentations |||[final project](https://github.com/sibirrer/strong_lensing_lectures/wiki/final_projects)  submission|
