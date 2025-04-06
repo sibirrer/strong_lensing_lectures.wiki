@@ -20,8 +20,8 @@
 | Mar 26 | [Micro-lensing II](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture16) ||||
 | Mar 31 | [Quasar microlensing](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture17) ||||
 | Apr 02 | Final project work|||
-| Apr 07 | Dark substructure I - gravitational imaging ||||
-| Apr 09 | Dark substructure II - flux ratio statistics ||||
+| Apr 07 | [Dark substructure I - gravitational imaging](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture18) ||||
+| Apr 09 | [Dark substructure II - flux ratio statistics](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture19) ||||
 | Apr 14 | Lensed supernovae - SN Refsdal and more  ||||
 | Apr 16 | Cosmic shear ||||
 | Apr 21 | CMB lensing ||||
