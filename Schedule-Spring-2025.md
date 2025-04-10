@@ -22,8 +22,8 @@
 | Apr 02 | Final project work|||
 | Apr 07 | [Dark substructure I - gravitational imaging](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture18) ||||
 | Apr 09 | [Dark substructure II - flux ratio statistics](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture19) ||||
-| Apr 14 | Lensed supernovae - SN Refsdal and more  ||||
-| Apr 16 | Cosmic shear ||||
+| Apr 14 | [Lensed supernovae - SN Refsdal and more](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture20)  ||||
+| Apr 16 | [Weak gravitational lensing](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture21) ||||
 | Apr 21 | CMB lensing ||||
 | Apr 23 | Lensing of a single star ||||
 | Apr 28 | Lensed gravitational waves ||||
