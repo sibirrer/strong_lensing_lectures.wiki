@@ -1,2 +1,6 @@
 
 ## CMB lensing
+
+Review articles:
+- [Louis 2006](https://arxiv.org/abs/astro-ph/0601594), weak gravitational lensing of the CMB
+- [Hansen et al. 2009](https://arxiv.org/abs/0911.0612), weak lensing of the CMB
