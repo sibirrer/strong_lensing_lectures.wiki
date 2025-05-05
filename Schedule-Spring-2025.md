@@ -28,5 +28,6 @@
 | Apr 23 | [Galaxy cluster lensing](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture23)  ||||
 | Apr 28 | [Multi-messenger gravitational lensing](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture24) ||||
 | Apr 30 | Final project work & [Lensing of a single star](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture25) ||||
-| May 05 | Final project work & special topic TBD ||||
-| May 07 | Final presentations |||[final project](https://github.com/sibirrer/strong_lensing_lectures/wiki/final_projects)  submission|
+| May 05 | Final project work & [latest exciting work](https://github.com/sibirrer/strong_lensing_lectures/wiki/lecture26) ||||
+| May 07 | Final presentations |||[final project](https://github.com/sibirrer/strong_lensing_lectures/wiki/final_projects) |
+| May 12 | [final project](https://github.com/sibirrer/strong_lensing_lectures/wiki/final_projects) submission deadline ||| submission|
